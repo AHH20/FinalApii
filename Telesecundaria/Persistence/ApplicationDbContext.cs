@@ -1567,6 +1567,16 @@ namespace Telesecundaria.Persistence
 
                 entity.HasIndex(e => e.Matricula).IsUnique();
 
+                entity.Property(e => e.Grado)
+                      .HasColumnName("grado")
+                      .HasMaxLength(10)
+                      .IsRequired();
+
+                entity.Property(e => e.Grupo)
+                      .HasColumnName("grupo")
+                      .HasMaxLength(10)
+                      .IsRequired();
+
                 entity.Property(e => e.Estado)
                       .HasColumnName("estado")
                       .HasMaxLength(10)

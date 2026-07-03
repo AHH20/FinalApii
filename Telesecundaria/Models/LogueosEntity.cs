@@ -14,6 +14,7 @@
         public DateTime? FechaCierre { get; set; }
 
         // Navegación
+        
         public UsuariosEntity? Usuario { get; set; }
     }
 }

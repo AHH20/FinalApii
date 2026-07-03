@@ -8,6 +8,6 @@
         public string ApellidoMaterno { get; set; }
         public string Curp { get; set; }
         public string TipoTitular { get; set; }
-        public string ClaveEntrega { get; set; }
+        public string? ClaveEntrega { get; set; }
     }
 }

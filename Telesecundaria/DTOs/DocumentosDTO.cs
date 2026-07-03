@@ -8,5 +8,7 @@
         public DateTime FechaSubida { get; set; }
         public string ClaveExpediente { get; set; }
         public string ClaveTipoDocumento { get; set; }
+
+
     }
 }
